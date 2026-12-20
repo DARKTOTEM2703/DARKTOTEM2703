@@ -1,37 +1,42 @@
-<!-- Header -->
-<h1 align="center">Hola, soy <span style="color:#00FFFF">Jafeth Gamboa</span> 👨‍💻</h1>
-<h3 align="center">Desarrollador Web Fullstack | Entusiasta de la Ciberseguridad 🔐</h3>
+# Jafeth Daniel Gamboa Baas
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Code-PHP-blue?style=flat&logo=php" />
-  <img src="https://img.shields.io/badge/Laravel-FF2D20?style=flat&logo=laravel&logoColor=white" />
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" />
-  <img src="https://img.shields.io/badge/CyberSecurity-000000?style=flat&logo=protonvpn&logoColor=white" />
-</p>
+**AI-Native Full Stack Developer | Agentic Software Engineering**
 
----
+Mérida, Yucatán, México — Open to remote work and project-based collaborations.
 
-### 🧠 Sobre mí
+Desarrollador full stack con experiencia en software empresarial, integración de servicios, seguridad de aplicaciones y desarrollo asistido por agentes de IA. Trabajo con especificaciones, criterios de aceptación, revisión técnica, pruebas automatizadas y despliegue.
 
-```js
-const jafeth = {
-  nombre: "Jafeth Gamboa",
-  profesion: "Fullstack Developer",
-  ubicacion: "Yucatán, México 🇲🇽",
-  intereses: ["Backend", "Frontend", "Ciberseguridad", "Automatización"],
-  enfoqueActual: "Laravel + Vue + Seguridad en APIs"
-};
-```
-<table>
-  <tr>
-    <td colspan="2" align="center"><strong>Stats 📊</strong></td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DARKTOTEM2703&theme=dark&layout=compact" alt="Top Langs" />
-    </td>
-    <td valign="top">
-      <img src="https://github-readme-stats.vercel.app/api/?username=DARKTOTEM2703&theme=dark" alt="GitHub Stats" />
-    </td>
-  </tr>
-</table>
+## Technical skills
+
+- Frontend: React, Next.js, Vue.js, TypeScript, Tailwind CSS.
+- Backend: NestJS, Node.js, Java, Spring Boot, PHP, Laravel, REST APIs, GraphQL.
+- Databases: PostgreSQL, MySQL, Supabase, Prisma, Drizzle ORM.
+- Cloud and DevOps: Google Cloud, Cloud Run, Docker, Git, GitHub, CI/CD.
+- AI-assisted engineering: Claude Code, Codex, agentic workflows, prompt engineering, code review, automated testing.
+- Application security: JWT, RBAC, multi-tenant isolation, API security, OWASP foundations.
+
+## What I work on
+
+- Multi-tenant SaaS applications and enterprise workflows.
+- Financial systems, dashboards and API integrations.
+- Mobile applications and AI-powered features.
+- Backend reliability, data integrity and automated testing.
+- Secure deployments and technical documentation.
+
+## Development workflow
+
+1. Define the problem and acceptance criteria.
+2. Break the work into specifications and tasks for coding agents.
+3. Review architecture, implementation and security implications.
+4. Validate changes with automated and functional tests.
+5. Deliver documented changes through pull requests.
+
+## Education
+
+Instituto Tecnológico de Mérida — Ingeniería en Sistemas Computacionales (degree completion process).
+
+## Availability
+
+Remote opportunities in software development, AI-native engineering and project-based delivery. Spanish and English.
+
+GitHub: [@DARKTOTEM2703](https://github.com/DARKTOTEM2703)

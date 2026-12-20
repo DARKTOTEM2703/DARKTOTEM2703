@@ -1,59 +1,99 @@
-# Jafeth Daniel Gamboa Baas
+<div align="center">
 
-**AI-Native Full Stack Developer · Agentic Software Engineering**
+<h1>Jafeth Daniel Gamboa Baas</h1>
 
-Mérida, México · Remote · Open to full-time and milestone-based projects
+<h3>AI-Native Full Stack Developer</h3>
 
-I build reliable software using AI coding agents, engineering fundamentals and automated testing. My professional experience focuses on financial SaaS, multi-tenant applications, service integrations and application security.
+<p>Agentic software engineering · Financial SaaS · Reliable systems</p>
 
-Trabajo con equipos que utilizan IA como parte central del desarrollo, desde las especificaciones y la arquitectura hasta la revisión técnica, las pruebas y la entrega.
+<p>📍 Mérida, México &nbsp; / &nbsp; Remote &nbsp; / &nbsp; Español · English</p>
 
-## Selected personal projects
+<a href="https://github.com/DARKTOTEM2703?tab=repositories"><img alt="Explore my repositories" src="https://img.shields.io/badge/Explore%20my%20work-24292f?style=for-the-badge&logo=github&logoColor=white"></a>
 
-| Project | Engineering focus | Stack |
-| :--- | :--- | :--- |
-| **SmartOrch** | Agentic coding assistant with retrieval-augmented generation (RAG) and local models. | Python, Ollama, VS Code |
-| **AbueloPay** | Mobile fintech application with AI assistance and payment integration in test mode. | Flutter, Laravel, Firebase, Vertex AI, Stripe |
-| **AFICO** | Loan and collections management platform. | Java, Spring Boot, Next.js, PostgreSQL |
-| **[TechShare](https://github.com/DARKTOTEM2703/Back-End-TechShare-Java)** | REST API for inventory and equipment loans. | Java, Spring Boot, MySQL |
+</div>
 
-SmartOrch, AbueloPay and AFICO are personal projects; public showcases are pending publication review. TechShare has a public backend repository.
+---
 
-## Engineering focus
+### About me
 
-- **AI-native development:** Claude Code, Codex, coding agents, structured specifications and human review.
-- **Financial SaaS:** data integrity, transactions, idempotency, reporting, multi-currency workflows.
-- **Backend and integrations:** REST, GraphQL, service-to-service authentication and multi-tenant architecture.
-- **Quality and reliability:** automated tests, static analysis, CI/CD, secure deployments and technical documentation.
+I build and maintain enterprise software with **Claude Code and Codex**, combining AI-assisted implementation with human review, automated tests and secure delivery. My focus is financial SaaS, multi-tenant systems and backend integrations.
 
-## Technology stack
+Desarrollador Full Stack de México. Busco equipos remotos que utilicen agentes de IA como metodología principal, así como colaboraciones por proyectos y entregables.
 
-| Area | Technologies |
+### Selected projects
+
+<table>
+<tr>
+<td width="50%" valign="top">
+<h3>SmartOrch</h3>
+<p><strong>Agentic tooling</strong></p>
+<p>Coding assistant with retrieval-augmented generation and local models.</p>
+<p><code>Python</code> <code>Ollama</code> <code>VS Code</code></p>
+<sub>Personal project · Private source</sub>
+</td>
+<td width="50%" valign="top">
+<h3>AbueloPay</h3>
+<p><strong>Mobile fintech</strong></p>
+<p>Mobile application with an AI assistant and test-mode payment integration.</p>
+<p><code>Flutter</code> <code>Laravel</code> <code>Firebase</code> <code>Stripe</code></p>
+<sub>Personal project · Private source</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>AFICO</h3>
+<p><strong>Loans & collections</strong></p>
+<p>Platform for loan management, collection workflows and financial records.</p>
+<p><code>Java</code> <code>Spring Boot</code> <code>Next.js</code> <code>PostgreSQL</code></p>
+<sub>Personal project · Private source</sub>
+</td>
+<td width="50%" valign="top">
+<h3>TechShare</h3>
+<p><strong>Inventory & equipment loans</strong></p>
+<p>REST API for materials and equipment management.</p>
+<p><code>Java</code> <code>Spring Boot</code> <code>MySQL</code></p>
+<a href="https://github.com/DARKTOTEM2703/Back-End-TechShare-Java">Explore public backend →</a>
+</td>
+</tr>
+</table>
+
+### Core stack
+
+<p>
+<img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white">
+<img alt="NestJS" src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white">
+<img alt="Next.js" src="https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=white">
+<img alt="React" src="https://img.shields.io/badge/React-17394D?style=flat-square&logo=react&logoColor=61DAFB">
+<img alt="Vue" src="https://img.shields.io/badge/Vue-247A63?style=flat-square&logo=vuedotjs&logoColor=white">
+<img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
+<img alt="Supabase" src="https://img.shields.io/badge/Supabase-14694D?style=flat-square&logo=supabase&logoColor=white">
+<img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
+<img alt="Google Cloud" src="https://img.shields.io/badge/Google%20Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white">
+</p>
+
+| Engineering | Experience |
 | :--- | :--- |
-| Frontend | TypeScript, React, Next.js, Vue, Flutter |
-| Backend | NestJS, Node.js, Java, Spring Boot, Laravel, Python |
-| Data | PostgreSQL, MySQL, Supabase, Prisma, Drizzle |
-| Cloud & QA | Google Cloud, Cloud Run, Docker, GitHub Actions, Jest, Playwright |
-| AI & security | Claude Code, Codex, RAG, Ollama, JWT, RBAC |
+| Applications | React, Next.js, Vue, Flutter |
+| Services | NestJS, Node.js, Java, Spring Boot, Laravel, Python |
+| Data | PostgreSQL, Supabase, MySQL, Prisma, Drizzle |
+| AI-native | Claude Code, Codex, agentic workflows, RAG, Ollama |
+| Delivery | Cloud Run, Docker, GitHub Actions, Jest, Playwright |
 
-## How I work
+### Engineering approach
 
-```mermaid
-flowchart LR
-    A[Requirements] --> B[Plan and implement]
-    B --> C[Review code]
-    C --> D[Test and validate]
-    D --> E[Deliver]
-    D -->|Regressions| B
-```
+**Define → Implement with agents → Review → Test → Deliver**
 
-AI agents accelerate implementation. I remain responsible for reviewing the architecture, checking security and validating results against acceptance criteria.
+- Financial data integrity, transactions, reporting and idempotency.
+- Tenant isolation, JWT/RBAC and service-to-service integrations.
+- Automated quality checks, CI/CD and documented releases.
 
-## Education & availability
+I use agents to accelerate implementation while retaining responsibility for technical decisions and validation.
 
-Computer Systems Engineering — Instituto Tecnológico de Mérida; coursework completed, degree pending.
+---
 
-- Native Spanish · Advanced English (self-assessed)
-- Remote opportunities from Mexico: AI-native software engineering, full-stack development, SaaS and project-based collaborations.
+### Education & availability
 
-**[View my public repositories](https://github.com/DARKTOTEM2703?tab=repositories)**
+Computer Systems Engineering · Instituto Tecnológico de Mérida  
+Coursework completed; degree pending. Native Spanish, advanced English (self-assessed).
+
+Open to remote AI-first engineering roles, full-stack development and milestone-based collaborations from Mexico.

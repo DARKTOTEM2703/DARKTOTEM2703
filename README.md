@@ -23,6 +23,14 @@ Desarrollador full stack con experiencia en software empresarial, integración d
 - Backend reliability, data integrity and automated testing.
 - Secure deployments and technical documentation.
 
+## Selected projects / Proyectos destacados
+
+| Project | What it demonstrates | Access |
+| --- | --- | --- |
+| AbueloPay | Android application with Flutter and Laravel, payment integration in test mode and an AI assistant. | Personal project; source pending publication review. |
+| AFICO | Loan and collections management platform with Java, Spring Boot, Next.js, PostgreSQL and Docker. | Personal project; source pending publication review. |
+| [TechShare](https://github.com/DARKTOTEM2703/Back-End-TechShare-Java) | Inventory and loan management backend with Java, Spring Boot and MySQL. | Public backend. |
+
 ## Development workflow
 
 1. Define the problem and acceptance criteria.

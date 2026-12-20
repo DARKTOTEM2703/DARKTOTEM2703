@@ -1,50 +1,59 @@
 # Jafeth Daniel Gamboa Baas
 
-**AI-Native Full Stack Developer | Agentic Software Engineering**
+**AI-Native Full Stack Developer · Agentic Software Engineering**
 
-Mérida, Yucatán, México — Open to remote work and project-based collaborations.
+Mérida, México · Remote · Open to full-time and milestone-based projects
 
-Desarrollador full stack con experiencia en software empresarial, integración de servicios, seguridad de aplicaciones y desarrollo asistido por agentes de IA. Trabajo con especificaciones, criterios de aceptación, revisión técnica, pruebas automatizadas y despliegue.
+I build reliable software using AI coding agents, engineering fundamentals and automated testing. My professional experience focuses on financial SaaS, multi-tenant applications, service integrations and application security.
 
-## Technical skills
+Trabajo con equipos que utilizan IA como parte central del desarrollo, desde las especificaciones y la arquitectura hasta la revisión técnica, las pruebas y la entrega.
 
-- Frontend: React, Next.js, Vue.js, TypeScript, Tailwind CSS.
-- Backend: NestJS, Node.js, Java, Spring Boot, PHP, Laravel, REST APIs, GraphQL.
-- Databases: PostgreSQL, MySQL, Supabase, Prisma, Drizzle ORM.
-- Cloud and DevOps: Google Cloud, Cloud Run, Docker, Git, GitHub, CI/CD.
-- AI-assisted engineering: Claude Code, Codex, agentic workflows, prompt engineering, code review, automated testing.
-- Application security: JWT, RBAC, multi-tenant isolation, API security, OWASP foundations.
+## Selected personal projects
 
-## What I work on
+| Project | Engineering focus | Stack |
+| :--- | :--- | :--- |
+| **SmartOrch** | Agentic coding assistant with retrieval-augmented generation (RAG) and local models. | Python, Ollama, VS Code |
+| **AbueloPay** | Mobile fintech application with AI assistance and payment integration in test mode. | Flutter, Laravel, Firebase, Vertex AI, Stripe |
+| **AFICO** | Loan and collections management platform. | Java, Spring Boot, Next.js, PostgreSQL |
+| **[TechShare](https://github.com/DARKTOTEM2703/Back-End-TechShare-Java)** | REST API for inventory and equipment loans. | Java, Spring Boot, MySQL |
 
-- Multi-tenant SaaS applications and enterprise workflows.
-- Financial systems, dashboards and API integrations.
-- Mobile applications and AI-powered features.
-- Backend reliability, data integrity and automated testing.
-- Secure deployments and technical documentation.
+SmartOrch, AbueloPay and AFICO are personal projects; public showcases are pending publication review. TechShare has a public backend repository.
 
-## Selected projects / Proyectos destacados
+## Engineering focus
 
-| Project | What it demonstrates | Access |
-| --- | --- | --- |
-| AbueloPay | Android application with Flutter and Laravel, payment integration in test mode and an AI assistant. | Personal project; source pending publication review. |
-| AFICO | Loan and collections management platform with Java, Spring Boot, Next.js, PostgreSQL and Docker. | Personal project; source pending publication review. |
-| [TechShare](https://github.com/DARKTOTEM2703/Back-End-TechShare-Java) | Inventory and loan management backend with Java, Spring Boot and MySQL. | Public backend. |
+- **AI-native development:** Claude Code, Codex, coding agents, structured specifications and human review.
+- **Financial SaaS:** data integrity, transactions, idempotency, reporting, multi-currency workflows.
+- **Backend and integrations:** REST, GraphQL, service-to-service authentication and multi-tenant architecture.
+- **Quality and reliability:** automated tests, static analysis, CI/CD, secure deployments and technical documentation.
 
-## Development workflow
+## Technology stack
 
-1. Define the problem and acceptance criteria.
-2. Break the work into specifications and tasks for coding agents.
-3. Review architecture, implementation and security implications.
-4. Validate changes with automated and functional tests.
-5. Deliver documented changes through pull requests.
+| Area | Technologies |
+| :--- | :--- |
+| Frontend | TypeScript, React, Next.js, Vue, Flutter |
+| Backend | NestJS, Node.js, Java, Spring Boot, Laravel, Python |
+| Data | PostgreSQL, MySQL, Supabase, Prisma, Drizzle |
+| Cloud & QA | Google Cloud, Cloud Run, Docker, GitHub Actions, Jest, Playwright |
+| AI & security | Claude Code, Codex, RAG, Ollama, JWT, RBAC |
 
-## Education
+## How I work
 
-Instituto Tecnológico de Mérida — Ingeniería en Sistemas Computacionales (degree completion process).
+```mermaid
+flowchart LR
+    A[Requirements] --> B[Plan and implement]
+    B --> C[Review code]
+    C --> D[Test and validate]
+    D --> E[Deliver]
+    D -->|Regressions| B
+```
 
-## Availability
+AI agents accelerate implementation. I remain responsible for reviewing the architecture, checking security and validating results against acceptance criteria.
 
-Remote opportunities in software development, AI-native engineering and project-based delivery. Spanish and English.
+## Education & availability
 
-GitHub: [@DARKTOTEM2703](https://github.com/DARKTOTEM2703)
+Computer Systems Engineering — Instituto Tecnológico de Mérida; coursework completed, degree pending.
+
+- Native Spanish · Advanced English (self-assessed)
+- Remote opportunities from Mexico: AI-native software engineering, full-stack development, SaaS and project-based collaborations.
+
+**[View my public repositories](https://github.com/DARKTOTEM2703?tab=repositories)**

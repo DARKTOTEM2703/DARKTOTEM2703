@@ -71,6 +71,15 @@ Desarrollador Full Stack de México. Busco equipos remotos que utilicen agentes 
 <a href="https://github.com/DARKTOTEM2703/smartorch-vscode">VS Code extension page →</a>
 </td>
 </tr>
+<tr>
+<td colspan="2" valign="top">
+<h3>NULL//CITY</h3>
+<p><strong>Story-driven learning game · In development</strong></p>
+<p>A game for one or two players to learn SQL and basic cybersecurity by querying the data of a city.</p>
+<p><code>TypeScript</code> <code>React</code> <code>Phaser</code> <code>Go</code> <code>PostgreSQL</code></p>
+<sub>Personal project · Private source</sub>
+</td>
+</tr>
 </table>
 
 ### Core stack

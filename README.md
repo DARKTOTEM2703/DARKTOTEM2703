@@ -12,6 +12,8 @@
 
 </div>
 
+> Construyo sistemas para finanzas, logística e inventarios, apps móviles, herramientas de IA local y juegos.
+
 ---
 
 ### About me
@@ -81,6 +83,14 @@ Desarrollador Full Stack de México. Busco equipos remotos que utilicen agentes 
 </td>
 </tr>
 </table>
+
+### Also building
+
+| Project | What it is | Stack |
+| :--- | :--- | :--- |
+| CyberIA | Local AI agent for security testing and learning | Python, FastAPI, Ollama, RAG |
+| Cyber Range ITM | Thesis project: Red Team vs Blue Team training platform with SIEM detection | Python, Flask, Wazuh |
+| Social simulator | Roblox game in progress | Lua, Rojo |
 
 ### Core stack
 

@@ -25,17 +25,33 @@ Desarrollador Full Stack de México. Busco equipos remotos que utilicen agentes 
 <table>
 <tr>
 <td width="50%" valign="top">
-<h3>SmartOrch</h3>
-<p><strong>Agentic tooling</strong></p>
-<p>Coding assistant with retrieval-augmented generation and local models.</p>
-<p><code>Python</code> <code>Ollama</code> <code>VS Code</code></p>
+<h3>Kai English</h3>
+<p><strong>Voice AI tutor</strong></p>
+<p>Spoken English practice with pronunciation scoring, evidence-checked corrections and level exams.</p>
+<p><code>TypeScript</code> <code>Gemini</code> <code>Vertex AI</code> <code>Cloud Run</code></p>
+<a href="https://kai-165841848837.us-central1.run.app">Try the live demo →</a>
+</td>
+<td width="50%" valign="top">
+<h3>Alacena</h3>
+<p><strong>Inventory & loans</strong></p>
+<p>Stock, warehouses, loan approvals and returns with role-based access.</p>
+<p><code>Java 21</code> <code>Spring Boot</code> <code>Next.js</code> <code>PostgreSQL</code></p>
+<sub>Personal project · Private source</sub>
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+<h3>Rutix</h3>
+<p><strong>Parcel logistics platform</strong></p>
+<p>Customers, warehouse, couriers, payments and shipment tracking.</p>
+<p><code>Laravel</code> <code>Next.js</code> <code>React</code> <code>PostgreSQL</code></p>
 <sub>Personal project · Private source</sub>
 </td>
 <td width="50%" valign="top">
 <h3>AbueloPay</h3>
-<p><strong>Mobile fintech</strong></p>
-<p>Mobile application with an AI assistant and test-mode payment integration.</p>
-<p><code>Flutter</code> <code>Laravel</code> <code>Firebase</code> <code>Stripe</code></p>
+<p><strong>Mobile fintech for older adults</strong></p>
+<p>Bill payments and top-ups with a voice assistant, family mode and anti-fraud tools. In testing.</p>
+<p><code>Flutter</code> <code>Laravel</code> <code>Stripe (test mode)</code> <code>Vertex AI</code></p>
 <sub>Personal project · Private source</sub>
 </td>
 </tr>
@@ -43,16 +59,16 @@ Desarrollador Full Stack de México. Busco equipos remotos que utilicen agentes 
 <td width="50%" valign="top">
 <h3>AFICO</h3>
 <p><strong>Loans & collections</strong></p>
-<p>Platform for loan management, collection workflows and financial records.</p>
+<p>Spring Boot API with admin, field-collector and customer web apps.</p>
 <p><code>Java</code> <code>Spring Boot</code> <code>Next.js</code> <code>PostgreSQL</code></p>
 <sub>Personal project · Private source</sub>
 </td>
 <td width="50%" valign="top">
-<h3>TechShare</h3>
-<p><strong>Inventory & equipment loans</strong></p>
-<p>REST API for materials and equipment management.</p>
-<p><code>Java</code> <code>Spring Boot</code> <code>MySQL</code></p>
-<a href="https://github.com/DARKTOTEM2703/Back-End-TechShare-Java">Explore public backend →</a>
+<h3>SmartOrch</h3>
+<p><strong>Local coding assistant</strong></p>
+<p>VS Code assistant running local models, with retrieval-augmented generation.</p>
+<p><code>Python</code> <code>Ollama</code> <code>VS Code</code></p>
+<a href="https://github.com/DARKTOTEM2703/smartorch-vscode">VS Code extension page →</a>
 </td>
 </tr>
 </table>

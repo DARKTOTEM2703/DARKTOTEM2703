@@ -90,6 +90,12 @@ Desarrollador Full Stack de México. Busco equipos remotos que utilicen agentes 
 <img alt="Next.js" src="https://img.shields.io/badge/Next.js-111111?style=flat-square&logo=nextdotjs&logoColor=white">
 <img alt="React" src="https://img.shields.io/badge/React-17394D?style=flat-square&logo=react&logoColor=61DAFB">
 <img alt="Vue" src="https://img.shields.io/badge/Vue-247A63?style=flat-square&logo=vuedotjs&logoColor=white">
+<img alt="Java" src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white">
+<img alt="Spring Boot" src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white">
+<img alt="Python" src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white">
+<img alt="Laravel" src="https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white">
+<img alt="Flutter" src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white">
+<img alt="Lua" src="https://img.shields.io/badge/Lua-2C2D72?style=flat-square&logo=lua&logoColor=white">
 <img alt="PostgreSQL" src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white">
 <img alt="Supabase" src="https://img.shields.io/badge/Supabase-14694D?style=flat-square&logo=supabase&logoColor=white">
 <img alt="Docker" src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white">
@@ -99,7 +105,8 @@ Desarrollador Full Stack de México. Busco equipos remotos que utilicen agentes 
 | Engineering | Experience |
 | :--- | :--- |
 | Applications | React, Next.js, Vue, Flutter |
-| Services | NestJS, Node.js, Java, Spring Boot, Laravel, Python |
+| Services | NestJS, Node.js, Java, Spring Boot, Laravel, Python, Go |
+| Games | Lua (Roblox), TypeScript (Phaser) |
 | Data | PostgreSQL, Supabase, MySQL, Prisma, Drizzle |
 | AI-native | Claude Code, Codex, agentic workflows, RAG, Ollama |
 | Delivery | Cloud Run, Docker, GitHub Actions, Jest, Playwright |

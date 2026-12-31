@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" width="1200" height="300" role="img" aria-label="Jafeth Daniel Gamboa Baas, desarrollador backend y full stack">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#1b1145"/></linearGradient>
+    <linearGradient id="ac" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#22d3ee"/><stop offset="1" stop-color="#a855f7"/></linearGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse"><path d="M40 0H0V40" fill="none" stroke="#ffffff" stroke-opacity=".06"/></pattern>
+  </defs>
+  <style>
+    text{font-family:'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif}
+    .mono{font-family:'JetBrains Mono',Consolas,monospace}
+    .cur{animation:b 1s steps(1) infinite}@keyframes b{50%{opacity:0}}
+    .orb{animation:f 7s ease-in-out infinite alternate}@keyframes f{to{transform:translateY(18px)}}
+  </style>
+  <rect width="1200" height="300" rx="18" fill="url(#bg)"/>
+  <rect width="1200" height="300" rx="18" fill="url(#grid)"/>
+  <circle class="orb" cx="1040" cy="90" r="70" fill="url(#ac)" opacity=".35"/>
+  <circle class="orb" cx="1110" cy="200" r="34" fill="url(#ac)" opacity=".55"/>
+  <text class="mono" x="60" y="72" font-size="20" fill="#22d3ee">&gt; hola, soy</text>
+  <text x="58" y="140" font-size="54" font-weight="700" fill="#f8fafc">Jafeth Daniel Gamboa Baas</text>
+  <rect x="60" y="162" width="230" height="5" rx="2.5" fill="url(#ac)"/>
+  <text x="60" y="212" font-size="28" fill="#cbd5e1">Backend &amp; Full Stack · Soluciones con IA</text>
+  <text class="mono" x="60" y="256" font-size="18" fill="#94a3b8">Mérida, México · remoto · español / english<tspan class="cur" fill="#a855f7"> ▍</tspan></text>
+</svg>

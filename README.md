@@ -53,7 +53,7 @@ Construyo APIs y sistemas de negocio de punta a punta: reglas en el servidor, pr
 
 | Proyecto | Qué demuestra | Stack | Código |
 |---|---|---|---|
-| Préstamos y cobranza | Cobros idempotentes y pruebas de punta a punta en CI | Java, Spring Boot, Next.js, PostgreSQL | Privado; revisión guiada |
+| AFICO · préstamos y cobranza | Cobros idempotentes y pruebas de punta a punta en CI | Java, Spring Boot, Next.js, PostgreSQL | [Código](https://github.com/DARKTOTEM2703/afico_sistema) |
 | Task API | JWT, permisos por dueño, adjuntos S3 y auditoría | NestJS, TypeORM, MySQL | [Código](https://github.com/DARKTOTEM2703/bap-task-api) |
 
 ## ⚙️ Cómo trabajo
